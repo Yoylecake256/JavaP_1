@@ -1,5 +1,5 @@
 //Primitive variable types
-public class Practical_1_A{
+public class Q_1{
     public static void main(String[] args){
         //Integer
         int a = 10;
